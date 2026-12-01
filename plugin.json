@@ -3,6 +3,7 @@
   "name": "Trash Bin",
   "description": "Monitor and manage your system trash directly from your status bar",
   "version": "1.4.0",
+  "requires_dms": ">=2.0.0",
   "author": "kerojiang",
   "icon": "delete",
   "capabilities": ["dankbar-widget"],
