@@ -6,6 +6,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -193,7 +194,7 @@ PluginComponent {
         Row {
             spacing: Theme.spacingXS
 
-            DankIcon {
+            DIcon {
                 name: "delete"
                 size: Theme.iconSize
                 color: root.trashFileCount > 0 ? Theme.primary : Theme.outline
@@ -206,7 +207,7 @@ PluginComponent {
         Column {
             spacing: Theme.spacingXS
 
-            DankIcon {
+            DIcon {
                 anchors.horizontalCenter: parent.horizontalCenter
                 name: "delete"
                 size: Theme.iconSize
@@ -241,7 +242,7 @@ PluginComponent {
                 width: parent.width
                 spacing: Theme.spacingM
 
-                DankDropdown {
+                DDropdown {
                     width: parent.width
                     text: root.tr("Clean-up Days")
                     description: root.tr("Delete files older than specified days")
@@ -280,7 +281,7 @@ PluginComponent {
                         color: Theme.surfaceText
                     }
 
-                    DankToggle {
+                    DToggle {
                         anchors.right: parent.right
                         anchors.rightMargin: Theme.spacingS
                         anchors.verticalCenter: parent.verticalCenter
@@ -300,7 +301,7 @@ PluginComponent {
                     color: Theme.surfaceContainerHigh
                 }
 
-                DankButton {
+                DButton {
                     width: parent.width
                     text: root.tr("Empty Trash")
                     enabled: root.trashFileCount > 0
